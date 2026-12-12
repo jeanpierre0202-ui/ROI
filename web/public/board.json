@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:52:10.806777+00:00",
+  "generated_at": "2026-12-12T09:32:30.464061+00:00",
   "macro": {
     "available": true,
     "regime": "expansion-leaning",
@@ -161,6 +161,10 @@
           {
             "title": "FRED (St. Louis Fed)",
             "url": "https://fred.stlouisfed.org/"
+          },
+          {
+            "title": "GDELT global news",
+            "url": "https://www.gdeltproject.org/"
           }
         ],
         "rank": 1,
@@ -173,16 +177,63 @@
             {
               "source": "Quant",
               "label": "Neutral"
+            },
+            {
+              "source": "Global news",
+              "label": "Neutral"
             }
           ],
           "note": "Sources point in different directions \u2014 no clear edge."
         },
         "news": {
-          "available": false,
+          "available": true,
           "tone": 0.0,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
+          "volume": 15,
+          "countries": [
+            "United States",
+            "China",
+            "South Korea",
+            "Turkey",
+            "Israel"
+          ],
+          "headlines": [
+            {
+              "title": "\u6700\u65b0\u51b0\u7bb1\u9500\u91cf\u6392\u884c\u699c 5000 - 9000\u5143\u9ad8\u4fdd\u9c9c\u4f18\u9009",
+              "url": "https://jd.zol.com.cn/1282/12822239.html",
+              "domain": "jd.zol.com.cn",
+              "country": "China"
+            },
+            {
+              "title": "Kassler mit Sauerkraut und Kartoffeln",
+              "url": "https://mail.freenet.de/lifestyle/ratgeber/kassler-mit-sauerkraut-und-kartoffeln-40522418.html",
+              "domain": "mail.freenet.de",
+              "country": ""
+            },
+            {
+              "title": "Warren Buffett Dies At 96 - Fulton County News",
+              "url": "https://www.fultoncountynews.com/articles/warren-buffett-dies-at-96/",
+              "domain": "fultoncountynews.com",
+              "country": "United States"
+            },
+            {
+              "title": "You might be able to get an iPhone Duo for the holidays after all",
+              "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+              "domain": "techcrunch.com",
+              "country": "United States"
+            },
+            {
+              "title": "12\u670810\u65e5\u7f8e\u80a1\u6210\u4ea4\u989d\u524d20 \uff1a \u7f8e\u5149\u6da8\u8d8511 % \u53d7\u82af\u7247\u6cd5\u6848\u7ea6\u675f\u7684\u80a1\u7968\u56de\u8d2d\u9501\u5b9a\u671f\u5230\u671f",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqveu9786133.shtml",
+              "domain": "finance.sina.com.cn",
+              "country": "China"
+            },
+            {
+              "title": "Here Are My Top ETFs to Buy in 2027 and Hold for Decades",
+              "url": "https://www.aol.com/articles/top-etfs-buy-2027-hold-224301000.html",
+              "domain": "aol.com",
+              "country": "United States"
+            }
+          ]
         }
       },
       {
@@ -300,52 +351,9 @@
         "news": {
           "available": true,
           "tone": -0.15,
-          "volume": 15,
-          "countries": [
-            "United States",
-            "China",
-            "South Korea",
-            "Canada",
-            "Turkey"
-          ],
-          "headlines": [
-            {
-              "title": "\ub274\uc695\uc99d\uc2dc , \uae30\uc220\uc8fc \ubc18\ub4f1 \u00b7 \uc5d0\ub108\uc9c0\uc8fc \uae09\ub77d\uc5d0 \ud63c\uc870\u22ef\ub098\uc2a4\ub2e5 1 . 1 % \u2191 [ \uc885\ud569 ] ",
-              "url": "https://www.etoday.co.kr/news/view/2660010",
-              "domain": "etoday.co.kr",
-              "country": "South Korea"
-            },
-            {
-              "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ? ",
-              "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-              "domain": "fool.com",
-              "country": "United States"
-            },
-            {
-              "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
-              "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/",
-              "domain": "fool.com",
-              "country": "United States"
-            },
-            {
-              "title": "Who Will Stock the Toothpaste ? - Dissent Magazine",
-              "url": "https://dissentmagazine.org/article/blueprint-market-socialism-review/",
-              "domain": "dissentmagazine.org",
-              "country": "United States"
-            },
-            {
-              "title": "The Curator : Best Amazon stocking stuffers under $25 for everyone on your list - National",
-              "url": "https://globalnews.ca/the-curator/12182505/best-amazon-stocking-stuffers-under-25-for-everyone-on-your-list/",
-              "domain": "globalnews.ca",
-              "country": "Canada"
-            },
-            {
-              "title": "12\u670810\u65e5\u7f8e\u80a1\u6210\u4ea4\u989d\u524d20 \uff1a \u7f8e\u5149\u6da8\u8d8511 % \u53d7\u82af\u7247\u6cd5\u6848\u7ea6\u675f\u7684\u80a1\u7968\u56de\u8d2d\u9501\u5b9a\u671f\u5230\u671f",
-              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqveu9786133.shtml",
-              "domain": "finance.sina.com.cn",
-              "country": "China"
-            }
-          ]
+          "volume": 0,
+          "countries": [],
+          "headlines": []
         }
       },
       {
@@ -436,10 +444,6 @@
           {
             "title": "FRED (St. Louis Fed)",
             "url": "https://fred.stlouisfed.org/"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
           }
         ],
         "rank": 3,
@@ -452,17 +456,13 @@
             {
               "source": "Quant",
               "label": "Neutral"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
             }
           ],
           "note": "Sources point in different directions \u2014 no clear edge."
         },
         "news": {
-          "available": true,
-          "tone": -0.28,
+          "available": false,
+          "tone": 0.0,
           "volume": 0,
           "countries": [],
           "headlines": []
@@ -556,10 +556,6 @@
           {
             "title": "FRED (St. Louis Fed)",
             "url": "https://fred.stlouisfed.org/"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
           }
         ],
         "rank": 4,
@@ -567,64 +563,21 @@
         "signal": 65,
         "consensus": {
           "direction": "Bearish",
-          "conviction": 41,
+          "conviction": 66,
           "votes": [
             {
               "source": "Quant",
               "label": "Bearish"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
             }
           ],
-          "note": "1 of 2 signals lean bearish."
+          "note": "1 of 1 signals lean bearish."
         },
         "news": {
-          "available": true,
+          "available": false,
           "tone": 0.0,
-          "volume": 13,
-          "countries": [
-            "United States"
-          ],
-          "headlines": [
-            {
-              "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ? ",
-              "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-              "domain": "fool.com",
-              "country": "United States"
-            },
-            {
-              "title": "Alphabet May End in the Red This Year . Here Why 2027 May Be Different . ",
-              "url": "https://www.aol.com/articles/alphabet-may-end-red-heres-135002000.html",
-              "domain": "aol.com",
-              "country": "United States"
-            },
-            {
-              "title": "A 60 - Year - Old Who Bought 1 , 000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027 . Here How Much His Gain Has Grown",
-              "url": "https://www.aol.com/articles/60-old-bought-1-000-141039000.html",
-              "domain": "aol.com",
-              "country": "United States"
-            },
-            {
-              "title": "Alphabet May End in the Red This Year . Here Why 2027 May Be Different . ",
-              "url": "https://www.fool.com/investing/2026/12/10/alphabet-may-end-in-red-2026-why-2027-may-be-different-googl/",
-              "domain": "fool.com",
-              "country": "United States"
-            },
-            {
-              "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
-              "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/",
-              "domain": "fool.com",
-              "country": "United States"
-            },
-            {
-              "title": "Jim Cramer top 10 things to watch in the stock market Thursday",
-              "url": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-              "domain": "cnbc.com",
-              "country": "United States"
-            }
-          ]
+          "volume": 0,
+          "countries": [],
+          "headlines": []
         }
       },
       {
@@ -715,6 +668,10 @@
           {
             "title": "FRED (St. Louis Fed)",
             "url": "https://fred.stlouisfed.org/"
+          },
+          {
+            "title": "GDELT global news",
+            "url": "https://www.gdeltproject.org/"
           }
         ],
         "rank": 5,
@@ -722,18 +679,22 @@
         "signal": 63,
         "consensus": {
           "direction": "Bullish",
-          "conviction": 66,
+          "conviction": 41,
           "votes": [
             {
               "source": "Quant",
               "label": "Bullish"
+            },
+            {
+              "source": "Global news",
+              "label": "Neutral"
             }
           ],
-          "note": "1 of 1 signals lean bullish."
+          "note": "1 of 2 signals lean bullish."
         },
         "news": {
-          "available": false,
-          "tone": 0.0,
+          "available": true,
+          "tone": 0.14,
           "volume": 0,
           "countries": [],
           "headlines": []
@@ -853,7 +814,7 @@
         },
         "news": {
           "available": true,
-          "tone": 0.0,
+          "tone": -0.34,
           "volume": 15,
           "countries": [
             "United States",
@@ -1570,10 +1531,37 @@
         },
         "news": {
           "available": true,
-          "tone": -0.01,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
+          "tone": 0.0,
+          "volume": 4,
+          "countries": [
+            "United States"
+          ],
+          "headlines": [
+            {
+              "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
+              "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/",
+              "domain": "fool.com",
+              "country": "United States"
+            },
+            {
+              "title": "Jim Cramer top 10 things to watch in the stock market Thursday",
+              "url": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+              "domain": "cnbc.com",
+              "country": "United States"
+            },
+            {
+              "title": "AMD , Broadcom , or Nvidia : Which AI Chip Stock Is the Best Buy for 2027 ? ",
+              "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
+              "domain": "fool.com",
+              "country": "United States"
+            },
+            {
+              "title": "1 Reliable Growth ETF Id Own Even if the Market Crashed Tomorrow",
+              "url": "https://www.aol.com/articles/1-reliable-growth-etf-id-111502000.html",
+              "domain": "aol.com",
+              "country": "United States"
+            }
+          ]
         }
       },
       {
@@ -1691,52 +1679,9 @@
         "news": {
           "available": true,
           "tone": -0.15,
-          "volume": 15,
-          "countries": [
-            "United States",
-            "China",
-            "South Korea",
-            "Canada",
-            "Turkey"
-          ],
-          "headlines": [
-            {
-              "title": "\ub274\uc695\uc99d\uc2dc , \uae30\uc220\uc8fc \ubc18\ub4f1 \u00b7 \uc5d0\ub108\uc9c0\uc8fc \uae09\ub77d\uc5d0 \ud63c\uc870\u22ef\ub098\uc2a4\ub2e5 1 . 1 % \u2191 [ \uc885\ud569 ] ",
-              "url": "https://www.etoday.co.kr/news/view/2660010",
-              "domain": "etoday.co.kr",
-              "country": "South Korea"
-            },
-            {
-              "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ? ",
-              "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-              "domain": "fool.com",
-              "country": "United States"
-            },
-            {
-              "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
-              "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/",
-              "domain": "fool.com",
-              "country": "United States"
-            },
-            {
-              "title": "Who Will Stock the Toothpaste ? - Dissent Magazine",
-              "url": "https://dissentmagazine.org/article/blueprint-market-socialism-review/",
-              "domain": "dissentmagazine.org",
-              "country": "United States"
-            },
-            {
-              "title": "The Curator : Best Amazon stocking stuffers under $25 for everyone on your list - National",
-              "url": "https://globalnews.ca/the-curator/12182505/best-amazon-stocking-stuffers-under-25-for-everyone-on-your-list/",
-              "domain": "globalnews.ca",
-              "country": "Canada"
-            },
-            {
-              "title": "12\u670810\u65e5\u7f8e\u80a1\u6210\u4ea4\u989d\u524d20 \uff1a \u7f8e\u5149\u6da8\u8d8511 % \u53d7\u82af\u7247\u6cd5\u6848\u7ea6\u675f\u7684\u80a1\u7968\u56de\u8d2d\u9501\u5b9a\u671f\u5230\u671f",
-              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqveu9786133.shtml",
-              "domain": "finance.sina.com.cn",
-              "country": "China"
-            }
-          ]
+          "volume": 0,
+          "countries": [],
+          "headlines": []
         }
       },
       {
@@ -1939,10 +1884,6 @@
           {
             "title": "FRED (St. Louis Fed)",
             "url": "https://fred.stlouisfed.org/"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
           }
         ],
         "rank": 6,
@@ -1955,17 +1896,13 @@
             {
               "source": "Quant",
               "label": "Neutral"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
             }
           ],
           "note": "Sources point in different directions \u2014 no clear edge."
         },
         "news": {
-          "available": true,
-          "tone": -0.28,
+          "available": false,
+          "tone": 0.0,
           "volume": 0,
           "countries": [],
           "headlines": []
@@ -2179,6 +2116,10 @@
           {
             "title": "FRED (St. Louis Fed)",
             "url": "https://fred.stlouisfed.org/"
+          },
+          {
+            "title": "GDELT global news",
+            "url": "https://www.gdeltproject.org/"
           }
         ],
         "rank": 8,
@@ -2191,16 +2132,29 @@
             {
               "source": "Quant",
               "label": "Neutral"
+            },
+            {
+              "source": "Global news",
+              "label": "Neutral"
             }
           ],
           "note": "Sources point in different directions \u2014 no clear edge."
         },
         "news": {
-          "available": false,
+          "available": true,
           "tone": 0.0,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
+          "volume": 1,
+          "countries": [
+            "United States"
+          ],
+          "headlines": [
+            {
+              "title": "Why Howmet Aerospace Soared Almost 6 % Skyward on Friday",
+              "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/?source=iedfolrf0000001",
+              "domain": "fool.com",
+              "country": "United States"
+            }
+          ]
         }
       }
     ]
@@ -2208,309 +2162,78 @@
   "crypto": {
     "long": [
       {
-        "name": "TRON",
-        "ticker": "TRX",
-        "sector": "Smart Contract L1",
-        "price": 0.269602,
-        "rsi": 54.9,
-        "volatility": 3.12,
-        "changes": {
-          "d1": 0.13,
-          "d7": 5.96,
-          "d30": -15.09
-        },
-        "levels": {
-          "pivot": 0.268711,
-          "support": 0.267691
-        },
-        "components": {
-          "momentum": 50,
-          "trend7d": 50,
-          "trend30d": 50,
-          "low_volatility": 97,
-          "rsi_balance": 100,
-          "market_depth": 86
-        },
-        "signal_long": 76,
-        "signal_short": 68,
-        "security": 93,
-        "risk": "low",
-        "spark": [
-          0.259873,
-          0.25855,
-          0.255531,
-          0.256192,
-          0.254627,
-          0.257516,
-          0.25882,
-          0.25964,
-          0.262722,
-          0.263112,
-          0.263283,
-          0.264673,
-          0.266262,
-          0.265744,
-          0.265214,
-          0.266341,
-          0.26569,
-          0.266289,
-          0.267924,
-          0.267466,
-          0.268184,
-          0.269258,
-          0.268275,
-          0.268324,
-          0.270397,
-          0.271588,
-          0.271382,
-          0.271714,
-          0.270913,
-          0.271451,
-          0.271282,
-          0.270147,
-          0.269556,
-          0.268667,
-          0.26847,
-          0.269741,
-          0.269175,
-          0.268679,
-          0.268121,
-          0.268661
-        ],
-        "thesis": "TRON: range-bound (30d -0.2%), RSI 55 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $0.27; stronger entry near support $0.27.",
-        "hold": "Hold while price stays above the pivot $0.27 and RSI holds the 40-68 band (now 55).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $0.27 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/tron"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
-          }
-        ],
-        "rank": 1,
-        "tier": "crown",
-        "signal": 76,
-        "consensus": {
-          "direction": "Bearish",
-          "conviction": 41,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bearish"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
-            }
-          ],
-          "note": "1 of 2 signals lean bearish."
-        },
-        "news": {
-          "available": true,
-          "tone": -0.53,
-          "volume": 2,
-          "countries": [
-            "China"
-          ],
-          "headlines": [
-            {
-              "title": "Sun calls for Trump - linked token delisting",
-              "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?t=Justin%20Sun%20calls%20for%20Trump%20family-linked%20WLFI%20token%20to%20be%20delisted&fnp_t=1796526008.598cb3e4ad50889d",
-              "domain": "cointelegraph.com",
-              "country": "China"
-            },
-            {
-              "title": "Sun calls for Trump - linked token delisting",
-              "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?t=Justin%20Sun%20calls%20for%20Trump%20family-linked%20WLFI%20token%20to%20be%20delisted&fnp_t=1796504236.cdddc96ac27db122",
-              "domain": "cointelegraph.com",
-              "country": "China"
-            }
-          ]
-        }
-      },
-      {
-        "name": "LEO Token",
-        "ticker": "LEO",
-        "sector": "Other",
-        "price": 9.3,
-        "rsi": 54.9,
-        "volatility": 5.93,
-        "changes": {
-          "d1": 0.07,
-          "d7": 7.35,
-          "d30": 0.68
-        },
-        "levels": {
-          "pivot": 9.30209,
-          "support": 9.260382
-        },
-        "components": {
-          "momentum": 50,
-          "trend7d": 50,
-          "trend30d": 50,
-          "low_volatility": 95,
-          "rsi_balance": 100,
-          "market_depth": 80
-        },
-        "signal_long": 74,
-        "signal_short": 67,
-        "security": 90,
-        "risk": "low",
-        "spark": [
-          8.713621,
-          8.808895,
-          8.755646,
-          8.821666,
-          8.847528,
-          8.931823,
-          8.93986,
-          8.948831,
-          8.949423,
-          8.900044,
-          8.949548,
-          8.980968,
-          8.95919,
-          8.977044,
-          9.003079,
-          8.991663,
-          9.134579,
-          9.166514,
-          9.157386,
-          9.166089,
-          9.006649,
-          9.020427,
-          9.103078,
-          9.103316,
-          9.097889,
-          9.073361,
-          9.059139,
-          9.065805,
-          9.173492,
-          9.10094,
-          9.101268,
-          9.145764,
-          9.245926,
-          9.308002,
-          9.315492,
-          9.315868,
-          9.260382,
-          9.321238,
-          9.321117,
-          9.293914
-        ],
-        "thesis": "LEO Token: range-bound (30d +0.2%), RSI 55 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $9.30; stronger entry near support $9.26.",
-        "hold": "Hold while price stays above the pivot $9.30 and RSI holds the 40-68 band (now 55).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $9.26 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/8418/large/leo-token.png?1696508607",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/leo-token"
-          }
-        ],
-        "rank": 2,
-        "tier": "crown",
-        "signal": 74,
-        "consensus": {
-          "direction": "Bullish",
-          "conviction": 66,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bullish"
-            }
-          ],
-          "note": "1 of 1 signals lean bullish."
-        },
-        "news": {
-          "available": false,
-          "tone": 0.0,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
-        }
-      },
-      {
         "name": "Bitcoin",
         "ticker": "BTC",
         "sector": "Store of Value",
-        "price": 47627,
-        "rsi": 68.7,
-        "volatility": 15.66,
+        "price": 47635,
+        "rsi": 63.4,
+        "volatility": 15.64,
         "changes": {
-          "d1": 1.63,
-          "d7": 7.49,
-          "d30": -35.31
+          "d1": 2.59,
+          "d7": 6.11,
+          "d30": -35.38
         },
         "levels": {
-          "pivot": 46844.315861,
+          "pivot": 46860.099654,
           "support": 45689.578764
         },
         "components": {
           "momentum": 49,
-          "trend7d": 51,
-          "trend30d": 52,
+          "trend7d": 50,
+          "trend30d": 51,
           "low_volatility": 86,
-          "rsi_balance": 70,
+          "rsi_balance": 82,
           "market_depth": 100
         },
-        "signal_long": 73,
-        "signal_short": 60,
-        "security": 88,
+        "signal_long": 75,
+        "signal_short": 62,
+        "security": 91,
         "risk": "low",
         "spark": [
-          44911.7526,
-          44035.559414,
-          42899.35082,
-          43527.055117,
-          42902.09623,
-          44121.406176,
-          43964.819802,
-          44974.037363,
-          46396.768402,
-          46641.531168,
-          46153.761917,
-          47494.228344,
-          48563.479572,
-          46807.477307,
-          47431.05502,
-          47670.432868,
-          46865.463177,
-          47524.377142,
-          47513.007193,
-          47627.821243,
-          47600.533484,
-          47531.687211,
-          47034.171888,
-          47601.60691,
-          48540.515404,
-          50559.882671,
-          49894.016922,
-          50425.156491,
-          48881.445258,
-          48461.148308,
-          48216.974722,
-          47568.050716,
-          47300.982126,
-          47324.47434,
-          46671.075157,
-          46816.717111,
-          46557.416919,
-          46938.446343,
-          46703.899119,
-          47446.212473
+          45130.182737,
+          41334.39356,
+          43296.316351,
+          43168.984868,
+          43097.709212,
+          43920.207936,
+          44568.965926,
+          46030.533125,
+          46393.576313,
+          46496.95115,
+          47208.597557,
+          48088.5664,
+          47584.286366,
+          46508.647493,
+          47491.319661,
+          47418.042839,
+          47005.345052,
+          47604.25646,
+          47831.928251,
+          46392.849376,
+          47462.88174,
+          47341.059963,
+          47520.696819,
+          48519.907919,
+          49620.943268,
+          50832.845549,
+          49985.449992,
+          48955.035533,
+          48678.734618,
+          47761.036089,
+          47867.388488,
+          47397.617172,
+          46950.765413,
+          46733.490811,
+          46818.253708,
+          46907.504691,
+          46700.960227,
+          46624.904503,
+          46947.138623,
+          47437.439284
         ],
-        "thesis": "Bitcoin: range-bound (30d +2.1%), RSI 69 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $46,844.32; stronger entry near support $45,689.58.",
-        "hold": "Hold while price stays above the pivot $46,844.32 and RSI holds the 40-68 band (now 69).",
+        "thesis": "Bitcoin: range-bound (30d +1.4%), RSI 63 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $46,860.10; stronger entry near support $45,689.58.",
+        "hold": "Hold while price stays above the pivot $46,860.10 and RSI holds the 40-68 band (now 63).",
         "sell": "Trim if RSI runs above 72 or price closes below support $45,689.58 on rising volume.",
         "flow_note": "",
         "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
@@ -2524,12 +2247,12 @@
             "url": "https://www.gdeltproject.org/"
           }
         ],
-        "rank": 3,
+        "rank": 1,
         "tier": "crown",
-        "signal": 73,
+        "signal": 75,
         "consensus": {
           "direction": "Bearish",
-          "conviction": 41,
+          "conviction": 78,
           "votes": [
             {
               "source": "Quant",
@@ -2537,14 +2260,14 @@
             },
             {
               "source": "Global news",
-              "label": "Neutral"
+              "label": "Bearish"
             }
           ],
-          "note": "1 of 2 signals lean bearish."
+          "note": "2 of 2 signals lean bearish."
         },
         "news": {
           "available": true,
-          "tone": 0.0,
+          "tone": -1.22,
           "volume": 15,
           "countries": [
             "United States",
@@ -2597,75 +2320,75 @@
         "name": "Ethereum",
         "ticker": "ETH",
         "sector": "Smart Contract L1",
-        "price": 1463.32,
-        "rsi": 70.1,
-        "volatility": 16.3,
+        "price": 1464.81,
+        "rsi": 65.8,
+        "volatility": 16.31,
         "changes": {
-          "d1": 0.88,
-          "d7": 4.7,
-          "d30": -28.54
+          "d1": 1.92,
+          "d7": 3.81,
+          "d30": -28.64
         },
         "levels": {
-          "pivot": 1447.762134,
+          "pivot": 1447.77243,
           "support": 1414.542317
         },
         "components": {
-          "momentum": 50,
-          "trend7d": 51,
-          "trend30d": 51,
+          "momentum": 49,
+          "trend7d": 50,
+          "trend30d": 50,
           "low_volatility": 85,
-          "rsi_balance": 67,
+          "rsi_balance": 76,
           "market_depth": 98
         },
-        "signal_long": 72,
-        "signal_short": 59,
-        "security": 86,
+        "signal_long": 73,
+        "signal_short": 61,
+        "security": 88,
         "risk": "low",
         "spark": [
-          1405.172972,
-          1398.175984,
-          1309.535495,
-          1328.991109,
-          1320.505284,
-          1391.307736,
-          1400.200438,
-          1404.585784,
-          1435.26473,
-          1449.338015,
-          1430.159693,
-          1479.843416,
-          1503.457757,
-          1461.666313,
-          1447.29124,
-          1450.757065,
-          1429.113472,
-          1449.645592,
-          1443.095947,
-          1446.900968,
-          1439.149863,
-          1434.283582,
-          1414.030903,
-          1416.878555,
-          1446.508979,
-          1526.632272,
-          1492.663243,
-          1509.998818,
-          1480.661664,
-          1481.363504,
-          1473.287101,
-          1471.726342,
-          1462.861306,
-          1462.958244,
-          1451.261823,
-          1452.993742,
-          1443.436102,
-          1444.311853,
-          1443.328455,
-          1456.50049
+          1408.103051,
+          1280.62435,
+          1312.246124,
+          1318.286787,
+          1332.907238,
+          1387.000103,
+          1406.77438,
+          1417.032262,
+          1438.946649,
+          1439.626379,
+          1469.184146,
+          1488.955073,
+          1482.971414,
+          1451.664595,
+          1456.108758,
+          1443.470049,
+          1437.359226,
+          1441.756049,
+          1457.499948,
+          1412.466345,
+          1433.853703,
+          1428.2047,
+          1421.842393,
+          1443.619435,
+          1472.463205,
+          1505.824851,
+          1502.824191,
+          1475.323109,
+          1478.411632,
+          1460.516486,
+          1464.84963,
+          1462.965483,
+          1449.322169,
+          1447.614107,
+          1447.895969,
+          1458.691317,
+          1440.053699,
+          1441.13028,
+          1449.085517,
+          1456.892942
         ],
-        "thesis": "Ethereum: range-bound (30d +1.4%), RSI 70 (overbought), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $1,447.76; stronger entry near support $1,414.54.",
-        "hold": "Hold while price stays above the pivot $1,447.76 and RSI holds the 40-68 band (now 70).",
+        "thesis": "Ethereum: range-bound (30d -0.1%), RSI 66 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $1,447.77; stronger entry near support $1,414.54.",
+        "hold": "Hold while price stays above the pivot $1,447.77 and RSI holds the 40-68 band (now 66).",
         "sell": "Trim if RSI runs above 72 or price closes below support $1,414.54 on rising volume.",
         "flow_note": "",
         "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
@@ -2679,9 +2402,9 @@
             "url": "https://www.gdeltproject.org/"
           }
         ],
-        "rank": 4,
-        "tier": "core",
-        "signal": 72,
+        "rank": 2,
+        "tier": "crown",
+        "signal": 73,
         "consensus": {
           "direction": "Bearish",
           "conviction": 41,
@@ -2706,520 +2429,78 @@
         }
       },
       {
-        "name": "XRP",
-        "ticker": "XRP",
-        "sector": "Payments",
-        "price": 0.780766,
-        "rsi": 65.3,
-        "volatility": 14.25,
-        "changes": {
-          "d1": -0.13,
-          "d7": 6.23,
-          "d30": -25.07
-        },
-        "levels": {
-          "pivot": 0.775624,
-          "support": 0.761515
-        },
-        "components": {
-          "momentum": 49,
-          "trend7d": 51,
-          "trend30d": 50,
-          "low_volatility": 87,
-          "rsi_balance": 77,
-          "market_depth": 93
-        },
-        "signal_long": 72,
-        "signal_short": 61,
-        "security": 87,
-        "risk": "low",
-        "spark": [
-          0.742173,
-          0.747738,
-          0.722866,
-          0.732876,
-          0.730187,
-          0.742803,
-          0.747816,
-          0.747144,
-          0.77787,
-          0.773704,
-          0.768486,
-          0.7811,
-          0.809161,
-          0.78807,
-          0.785296,
-          0.790168,
-          0.78469,
-          0.794896,
-          0.792361,
-          0.802037,
-          0.798376,
-          0.792579,
-          0.783737,
-          0.78508,
-          0.800085,
-          0.824984,
-          0.80499,
-          0.815056,
-          0.810673,
-          0.813008,
-          0.799763,
-          0.798169,
-          0.789128,
-          0.78453,
-          0.783547,
-          0.781695,
-          0.768681,
-          0.768374,
-          0.77256,
-          0.778203
-        ],
-        "thesis": "XRP: range-bound (30d +0.3%), RSI 65 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $0.78; stronger entry near support $0.76.",
-        "hold": "Hold while price stays above the pivot $0.78 and RSI holds the 40-68 band (now 65).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $0.76 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/ripple"
-          }
-        ],
-        "rank": 5,
-        "tier": "core",
-        "signal": 72,
-        "consensus": {
-          "direction": "Bearish",
-          "conviction": 66,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bearish"
-            }
-          ],
-          "note": "1 of 1 signals lean bearish."
-        },
-        "news": {
-          "available": false,
-          "tone": 0.0,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
-        }
-      },
-      {
-        "name": "Solana",
-        "ticker": "SOL",
-        "sector": "Smart Contract L1",
-        "price": 58.01,
-        "rsi": 65.3,
-        "volatility": 15.05,
-        "changes": {
-          "d1": 0.65,
-          "d7": 1.54,
-          "d30": -30.11
-        },
-        "levels": {
-          "pivot": 57.28046,
-          "support": 56.032965
-        },
-        "components": {
-          "momentum": 49,
-          "trend7d": 51,
-          "trend30d": 51,
-          "low_volatility": 86,
-          "rsi_balance": 77,
-          "market_depth": 91
-        },
-        "signal_long": 72,
-        "signal_short": 61,
-        "security": 86,
-        "risk": "low",
-        "spark": [
-          57.552592,
-          56.642148,
-          55.268599,
-          56.129554,
-          56.186701,
-          59.153961,
-          59.226553,
-          59.967746,
-          61.69481,
-          61.912413,
-          60.75969,
-          61.759686,
-          62.639608,
-          61.451213,
-          59.989419,
-          59.320582,
-          59.090078,
-          59.888048,
-          60.029488,
-          59.83061,
-          60.686019,
-          59.994158,
-          59.06893,
-          59.502441,
-          60.509691,
-          62.807561,
-          61.599952,
-          62.362087,
-          60.798395,
-          60.632887,
-          59.977629,
-          59.280073,
-          58.855856,
-          58.6172,
-          57.843878,
-          57.272078,
-          57.049552,
-          56.888072,
-          56.88745,
-          57.591627
-        ],
-        "thesis": "Solana: range-bound (30d +1.8%), RSI 65 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $57.28; stronger entry near support $56.03.",
-        "hold": "Hold while price stays above the pivot $57.28 and RSI holds the 40-68 band (now 65).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $56.03 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/solana"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
-          }
-        ],
-        "rank": 6,
-        "tier": "core",
-        "signal": 72,
-        "consensus": {
-          "direction": "Bearish",
-          "conviction": 41,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bearish"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
-            }
-          ],
-          "note": "1 of 2 signals lean bearish."
-        },
-        "news": {
-          "available": true,
-          "tone": 0.21,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
-        }
-      },
-      {
-        "name": "BNB",
-        "ticker": "BNB",
-        "sector": "Exchange / L1",
-        "price": 449.28,
-        "rsi": 80.0,
-        "volatility": 13.09,
-        "changes": {
-          "d1": 1.91,
-          "d7": 3.12,
-          "d30": -33.37
-        },
-        "levels": {
-          "pivot": 442.920423,
-          "support": 433.93564
-        },
-        "components": {
-          "momentum": 50,
-          "trend7d": 50,
-          "trend30d": 52,
-          "low_volatility": 88,
-          "rsi_balance": 45,
-          "market_depth": 95
-        },
-        "signal_long": 69,
-        "signal_short": 55,
-        "security": 81,
-        "risk": "low",
-        "spark": [
-          440.077366,
-          436.26996,
-          419.323037,
-          424.889867,
-          422.506932,
-          438.615422,
-          439.097224,
-          442.816951,
-          456.304998,
-          461.38708,
-          457.643134,
-          461.644454,
-          467.177067,
-          449.231157,
-          449.152612,
-          451.088898,
-          445.367218,
-          452.484282,
-          449.029835,
-          446.241721,
-          447.412213,
-          448.525058,
-          441.825381,
-          445.540981,
-          449.877229,
-          464.598295,
-          455.010729,
-          457.967375,
-          451.588287,
-          449.910748,
-          447.910506,
-          444.970686,
-          443.025948,
-          444.469589,
-          441.881202,
-          442.461172,
-          441.354565,
-          444.533057,
-          443.262853,
-          447.446426
-        ],
-        "thesis": "BNB: range-bound (30d +2.1%), RSI 80 (overbought), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $442.92; stronger entry near support $433.94.",
-        "hold": "Hold while price stays above the pivot $442.92 and RSI holds the 40-68 band (now 80).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $433.94 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/binancecoin"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
-          }
-        ],
-        "rank": 7,
-        "tier": "core",
-        "signal": 69,
-        "consensus": {
-          "direction": "Bearish",
-          "conviction": 41,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bearish"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
-            }
-          ],
-          "note": "1 of 2 signals lean bearish."
-        },
-        "news": {
-          "available": true,
-          "tone": 0.04,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
-        }
-      },
-      {
-        "name": "Bitcoin Cash",
-        "ticker": "BCH",
-        "sector": "Payments",
-        "price": 186.78,
-        "rsi": 56.1,
-        "volatility": 15.81,
-        "changes": {
-          "d1": 3.36,
-          "d7": 10.3,
-          "d30": -18.03
-        },
-        "levels": {
-          "pivot": 184.413634,
-          "support": 178.915648
-        },
-        "components": {
-          "momentum": 50,
-          "trend7d": 49,
-          "trend30d": 53,
-          "low_volatility": 86,
-          "rsi_balance": 97,
-          "market_depth": 64
-        },
-        "signal_long": 69,
-        "signal_short": 65,
-        "security": 79,
-        "risk": "low",
-        "spark": [
-          168.662333,
-          162.068175,
-          152.882877,
-          154.773017,
-          155.501913,
-          162.738437,
-          164.216486,
-          172.859154,
-          178.283073,
-          179.887633,
-          179.756544,
-          182.417794,
-          184.882972,
-          184.495158,
-          184.70069,
-          188.30091,
-          184.100505,
-          185.684825,
-          190.668749,
-          186.421558,
-          186.511204,
-          188.12988,
-          183.177346,
-          185.484534,
-          188.010521,
-          190.184565,
-          185.439565,
-          187.362063,
-          186.33451,
-          186.706392,
-          185.099684,
-          183.106733,
-          182.384944,
-          183.041126,
-          181.966026,
-          180.513022,
-          181.834141,
-          190.216726,
-          188.438096,
-          186.251816
-        ],
-        "thesis": "Bitcoin Cash: uptrend (30d +3.8%), RSI 56 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $184.41; stronger entry near support $178.92.",
-        "hold": "Hold while price stays above the pivot $184.41 and RSI holds the 40-68 band (now 56).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $178.92 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png?1696501932",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/bitcoin-cash"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
-          }
-        ],
-        "rank": 8,
-        "tier": "core",
-        "signal": 69,
-        "consensus": {
-          "direction": "Bearish",
-          "conviction": 41,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bearish"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
-            }
-          ],
-          "note": "1 of 2 signals lean bearish."
-        },
-        "news": {
-          "available": true,
-          "tone": -0.54,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
-        }
-      }
-    ],
-    "short": [
-      {
         "name": "TRON",
         "ticker": "TRX",
         "sector": "Smart Contract L1",
-        "price": 0.269602,
-        "rsi": 54.9,
-        "volatility": 3.12,
+        "price": 0.270019,
+        "rsi": 66.7,
+        "volatility": 3.05,
         "changes": {
-          "d1": 0.13,
-          "d7": 5.96,
-          "d30": -15.09
+          "d1": 0.16,
+          "d7": 3.76,
+          "d30": -14.79
         },
         "levels": {
-          "pivot": 0.268711,
+          "pivot": 0.268773,
           "support": 0.267691
         },
         "components": {
-          "momentum": 50,
-          "trend7d": 50,
+          "momentum": 51,
+          "trend7d": 51,
           "trend30d": 50,
           "low_volatility": 97,
-          "rsi_balance": 100,
+          "rsi_balance": 74,
           "market_depth": 86
         },
-        "signal_long": 76,
-        "signal_short": 68,
-        "security": 93,
+        "signal_long": 73,
+        "signal_short": 63,
+        "security": 87,
         "risk": "low",
         "spark": [
-          0.259873,
-          0.25855,
-          0.255531,
-          0.256192,
-          0.254627,
-          0.257516,
-          0.25882,
-          0.25964,
-          0.262722,
-          0.263112,
-          0.263283,
-          0.264673,
-          0.266262,
-          0.265744,
-          0.265214,
-          0.266341,
-          0.26569,
-          0.266289,
-          0.267924,
-          0.267466,
-          0.268184,
-          0.269258,
-          0.268275,
-          0.268324,
-          0.270397,
-          0.271588,
-          0.271382,
-          0.271714,
-          0.270913,
-          0.271451,
-          0.271282,
-          0.270147,
-          0.269556,
-          0.268667,
-          0.26847,
-          0.269741,
-          0.269175,
-          0.268679,
-          0.268121,
-          0.268661
+          0.258624,
+          0.256929,
+          0.255978,
+          0.255041,
+          0.255073,
+          0.257192,
+          0.258974,
+          0.261838,
+          0.263212,
+          0.263251,
+          0.263527,
+          0.265245,
+          0.266145,
+          0.265755,
+          0.266094,
+          0.265861,
+          0.265865,
+          0.266486,
+          0.268273,
+          0.266405,
+          0.268492,
+          0.26933,
+          0.268419,
+          0.269593,
+          0.270285,
+          0.271298,
+          0.271748,
+          0.270496,
+          0.270844,
+          0.270851,
+          0.270842,
+          0.26993,
+          0.269194,
+          0.267691,
+          0.268813,
+          0.269716,
+          0.26876,
+          0.268566,
+          0.267779,
+          0.268949
         ],
-        "thesis": "TRON: range-bound (30d -0.2%), RSI 55 (neutral), low volatility.",
+        "thesis": "TRON: range-bound (30d +0.1%), RSI 67 (neutral), low volatility.",
         "buy": "Add on pullbacks toward the 30-day pivot $0.27; stronger entry near support $0.27.",
-        "hold": "Hold while price stays above the pivot $0.27 and RSI holds the 40-68 band (now 55).",
+        "hold": "Hold while price stays above the pivot $0.27 and RSI holds the 40-68 band (now 67).",
         "sell": "Trim if RSI runs above 72 or price closes below support $0.27 on rising volume.",
         "flow_note": "",
         "image": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311",
@@ -3233,9 +2514,9 @@
             "url": "https://www.gdeltproject.org/"
           }
         ],
-        "rank": 1,
+        "rank": 3,
         "tier": "crown",
-        "signal": 68,
+        "signal": 73,
         "consensus": {
           "direction": "Bearish",
           "conviction": 41,
@@ -3275,19 +2556,565 @@
         }
       },
       {
+        "name": "BNB",
+        "ticker": "BNB",
+        "sector": "Exchange / L1",
+        "price": 450.68,
+        "rsi": 71.0,
+        "volatility": 13.05,
+        "changes": {
+          "d1": 2.75,
+          "d7": 1.32,
+          "d30": -33.3
+        },
+        "levels": {
+          "pivot": 443.232522,
+          "support": 433.93564
+        },
+        "components": {
+          "momentum": 50,
+          "trend7d": 50,
+          "trend30d": 51,
+          "low_volatility": 88,
+          "rsi_balance": 65,
+          "market_depth": 95
+        },
+        "signal_long": 72,
+        "signal_short": 59,
+        "security": 86,
+        "risk": "low",
+        "spark": [
+          445.639582,
+          412.96564,
+          421.56666,
+          423.920873,
+          426.947861,
+          437.108508,
+          442.66625,
+          449.956151,
+          458.603186,
+          460.616342,
+          462.588531,
+          463.647078,
+          457.146246,
+          448.055544,
+          450.993016,
+          450.06844,
+          448.363946,
+          449.403583,
+          449.678098,
+          437.584382,
+          446.652254,
+          446.521707,
+          445.140482,
+          449.913516,
+          457.021355,
+          459.442214,
+          454.411143,
+          447.911179,
+          448.490994,
+          443.754182,
+          446.54818,
+          443.137261,
+          440.169197,
+          440.199351,
+          439.538107,
+          442.962532,
+          441.037131,
+          443.016808,
+          445.607213,
+          447.712785
+        ],
+        "thesis": "BNB: range-bound (30d +1.0%), RSI 71 (overbought), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $443.23; stronger entry near support $433.94.",
+        "hold": "Hold while price stays above the pivot $443.23 and RSI holds the 40-68 band (now 71).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $433.94 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/binancecoin"
+          },
+          {
+            "title": "GDELT global news",
+            "url": "https://www.gdeltproject.org/"
+          }
+        ],
+        "rank": 4,
+        "tier": "core",
+        "signal": 72,
+        "consensus": {
+          "direction": "Bearish",
+          "conviction": 41,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bearish"
+            },
+            {
+              "source": "Global news",
+              "label": "Neutral"
+            }
+          ],
+          "note": "1 of 2 signals lean bearish."
+        },
+        "news": {
+          "available": true,
+          "tone": 0.04,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      },
+      {
+        "name": "Solana",
+        "ticker": "SOL",
+        "sector": "Smart Contract L1",
+        "price": 57.85,
+        "rsi": 65.2,
+        "volatility": 15.05,
+        "changes": {
+          "d1": 1.97,
+          "d7": 0.02,
+          "d30": -30.35
+        },
+        "levels": {
+          "pivot": 57.237501,
+          "support": 56.032965
+        },
+        "components": {
+          "momentum": 50,
+          "trend7d": 51,
+          "trend30d": 51,
+          "low_volatility": 86,
+          "rsi_balance": 78,
+          "market_depth": 91
+        },
+        "signal_long": 72,
+        "signal_short": 62,
+        "security": 86,
+        "risk": "low",
+        "spark": [
+          57.588385,
+          53.946875,
+          55.666056,
+          56.472959,
+          57.304507,
+          58.708017,
+          59.384313,
+          60.713861,
+          61.778016,
+          61.527147,
+          61.665747,
+          61.759946,
+          62.139748,
+          60.844346,
+          59.709903,
+          59.164168,
+          59.283989,
+          59.504093,
+          60.291492,
+          58.759031,
+          59.890255,
+          59.810173,
+          59.555952,
+          60.503242,
+          61.819541,
+          61.925162,
+          61.955192,
+          60.465625,
+          60.811234,
+          59.640318,
+          59.686876,
+          59.04364,
+          58.165457,
+          57.90504,
+          57.640519,
+          57.428282,
+          56.859015,
+          56.145199,
+          57.293946,
+          57.685726
+        ],
+        "thesis": "Solana: range-bound (30d +0.9%), RSI 65 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $57.24; stronger entry near support $56.03.",
+        "hold": "Hold while price stays above the pivot $57.24 and RSI holds the 40-68 band (now 65).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $56.03 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/solana"
+          }
+        ],
+        "rank": 5,
+        "tier": "core",
+        "signal": 72,
+        "consensus": {
+          "direction": "Bearish",
+          "conviction": 66,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bearish"
+            }
+          ],
+          "note": "1 of 1 signals lean bearish."
+        },
+        "news": {
+          "available": false,
+          "tone": 0.0,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      },
+      {
+        "name": "XRP",
+        "ticker": "XRP",
+        "sector": "Payments",
+        "price": 0.780005,
+        "rsi": 72.4,
+        "volatility": 14.2,
+        "changes": {
+          "d1": 0.59,
+          "d7": 4.29,
+          "d30": -25.31
+        },
+        "levels": {
+          "pivot": 0.775331,
+          "support": 0.761515
+        },
+        "components": {
+          "momentum": 50,
+          "trend7d": 50,
+          "trend30d": 50,
+          "low_volatility": 87,
+          "rsi_balance": 62,
+          "market_depth": 93
+        },
+        "signal_long": 70,
+        "signal_short": 58,
+        "security": 84,
+        "risk": "low",
+        "spark": [
+          0.752344,
+          0.711461,
+          0.726738,
+          0.730844,
+          0.735943,
+          0.739908,
+          0.746694,
+          0.769596,
+          0.772087,
+          0.772803,
+          0.779744,
+          0.791929,
+          0.801824,
+          0.781625,
+          0.791566,
+          0.787042,
+          0.787463,
+          0.790856,
+          0.799655,
+          0.784313,
+          0.790288,
+          0.788785,
+          0.787698,
+          0.799869,
+          0.809709,
+          0.809743,
+          0.815165,
+          0.802064,
+          0.812887,
+          0.799605,
+          0.802172,
+          0.795685,
+          0.782123,
+          0.776926,
+          0.782529,
+          0.780174,
+          0.770765,
+          0.767038,
+          0.774565,
+          0.778395
+        ],
+        "thesis": "XRP: range-bound (30d -0.2%), RSI 72 (overbought), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $0.78; stronger entry near support $0.76.",
+        "hold": "Hold while price stays above the pivot $0.78 and RSI holds the 40-68 band (now 72).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $0.76 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/ripple"
+          },
+          {
+            "title": "GDELT global news",
+            "url": "https://www.gdeltproject.org/"
+          }
+        ],
+        "rank": 6,
+        "tier": "core",
+        "signal": 70,
+        "consensus": {
+          "direction": "Bearish",
+          "conviction": 41,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bearish"
+            },
+            {
+              "source": "Global news",
+              "label": "Neutral"
+            }
+          ],
+          "note": "1 of 2 signals lean bearish."
+        },
+        "news": {
+          "available": true,
+          "tone": 0.16,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      },
+      {
+        "name": "Hyperliquid",
+        "ticker": "HYPE",
+        "sector": "Other",
+        "price": 60.1,
+        "rsi": 68.2,
+        "volatility": 17.8,
+        "changes": {
+          "d1": 2.73,
+          "d7": 0.22,
+          "d30": -15.92
+        },
+        "levels": {
+          "pivot": 59.192255,
+          "support": 57.691475
+        },
+        "components": {
+          "momentum": 50,
+          "trend7d": 52,
+          "trend30d": 51,
+          "low_volatility": 84,
+          "rsi_balance": 71,
+          "market_depth": 84
+        },
+        "signal_long": 69,
+        "signal_short": 60,
+        "security": 81,
+        "risk": "low",
+        "spark": [
+          59.366768,
+          55.171125,
+          57.655047,
+          59.071107,
+          59.065595,
+          59.09058,
+          61.42741,
+          61.946002,
+          61.393155,
+          63.040213,
+          62.206117,
+          62.663809,
+          61.167336,
+          59.210459,
+          58.310824,
+          57.784474,
+          58.558193,
+          58.974978,
+          60.011211,
+          57.925616,
+          59.677637,
+          59.420712,
+          59.139593,
+          60.900117,
+          62.734854,
+          63.220379,
+          62.964509,
+          62.641499,
+          63.017756,
+          62.205027,
+          63.470266,
+          61.312158,
+          60.216113,
+          59.471585,
+          59.090339,
+          58.979851,
+          58.326653,
+          58.767559,
+          59.816818,
+          59.273427
+        ],
+        "thesis": "Hyperliquid: range-bound (30d +1.5%), RSI 68 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $59.19; stronger entry near support $57.69.",
+        "hold": "Hold while price stays above the pivot $59.19 and RSI holds the 40-68 band (now 68).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $57.69 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/hyperliquid"
+          },
+          {
+            "title": "GDELT global news",
+            "url": "https://www.gdeltproject.org/"
+          }
+        ],
+        "rank": 7,
+        "tier": "core",
+        "signal": 69,
+        "consensus": {
+          "direction": "Bearish",
+          "conviction": 41,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bearish"
+            },
+            {
+              "source": "Global news",
+              "label": "Neutral"
+            }
+          ],
+          "note": "1 of 2 signals lean bearish."
+        },
+        "news": {
+          "available": true,
+          "tone": 0.01,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      },
+      {
+        "name": "WhiteBIT Coin",
+        "ticker": "WBT",
+        "sector": "Other",
+        "price": 49.12,
+        "rsi": 62.1,
+        "volatility": 15.35,
+        "changes": {
+          "d1": 2.28,
+          "d7": 4.86,
+          "d30": -30.88
+        },
+        "levels": {
+          "pivot": 48.438428,
+          "support": 47.291976
+        },
+        "components": {
+          "momentum": 49,
+          "trend7d": 50,
+          "trend30d": 51,
+          "low_volatility": 86,
+          "rsi_balance": 84,
+          "market_depth": 73
+        },
+        "signal_long": 69,
+        "signal_short": 62,
+        "security": 80,
+        "risk": "low",
+        "spark": [
+          46.960905,
+          42.998084,
+          44.720338,
+          44.687367,
+          44.759184,
+          45.837342,
+          46.539759,
+          47.855418,
+          48.321528,
+          48.428088,
+          49.218764,
+          50.174767,
+          49.718247,
+          48.596215,
+          49.439164,
+          49.243435,
+          48.903627,
+          49.403928,
+          49.727571,
+          48.110528,
+          49.202781,
+          49.025882,
+          49.131645,
+          50.10018,
+          51.193233,
+          52.103593,
+          51.440106,
+          50.386336,
+          50.206311,
+          49.367258,
+          49.36404,
+          48.985752,
+          48.532148,
+          48.378606,
+          48.40565,
+          48.580274,
+          48.293531,
+          48.225918,
+          48.522573,
+          48.905321
+        ],
+        "thesis": "WhiteBIT Coin: range-bound (30d +0.9%), RSI 62 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $48.44; stronger entry near support $47.29.",
+        "hold": "Hold while price stays above the pivot $48.44 and RSI holds the 40-68 band (now 62).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $47.29 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/27045/large/wbt_token.png?1696526096",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/whitebit"
+          }
+        ],
+        "rank": 8,
+        "tier": "core",
+        "signal": 69,
+        "consensus": {
+          "direction": "Bearish",
+          "conviction": 66,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bearish"
+            }
+          ],
+          "note": "1 of 1 signals lean bearish."
+        },
+        "news": {
+          "available": false,
+          "tone": 0.0,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      }
+    ],
+    "short": [
+      {
         "name": "United Stables",
         "ticker": "U",
         "sector": "Other",
         "price": 1.0,
-        "rsi": 55.5,
+        "rsi": 54.7,
         "volatility": 0.26,
         "changes": {
-          "d1": 0.02,
-          "d7": 0.14,
+          "d1": 0.03,
+          "d7": 0.15,
           "d30": 0.06
         },
         "levels": {
-          "pivot": 0.999997,
+          "pivot": 0.999996,
           "support": 0.999662
         },
         "components": {
@@ -3300,53 +3127,53 @@
         },
         "signal_long": 59,
         "signal_short": 68,
-        "security": 63,
+        "security": 64,
         "risk": "med",
         "spark": [
-          0.998529,
-          0.998703,
-          0.999155,
-          0.999251,
-          0.999384,
-          0.999263,
-          0.999392,
-          0.99944,
-          0.999128,
-          0.999458,
-          0.999378,
-          0.999648,
-          0.999859,
-          0.999414,
-          0.999826,
-          0.999778,
-          0.99956,
-          0.999667,
-          1.000002,
-          1.000092,
-          0.999893,
-          0.999844,
-          1.000095,
-          0.999839,
-          0.999681,
-          1.000138,
-          1.000136,
-          1.000147,
-          1.000196,
-          1.000075,
+          0.998848,
+          0.99877,
+          0.999296,
+          0.999401,
+          0.999237,
+          0.999215,
+          0.999368,
+          0.999444,
+          0.999531,
+          0.999031,
+          0.999649,
+          0.999884,
+          0.999908,
+          0.999702,
+          0.999957,
+          0.999772,
+          0.999592,
+          0.999791,
+          1.000027,
+          0.999865,
+          0.999814,
+          1.000059,
+          1.000003,
+          1.000081,
+          1.000387,
+          1.000212,
+          1.000065,
           1.000139,
-          0.999879,
-          1.000118,
-          1.000066,
-          1.000036,
-          1.000073,
-          0.999977,
-          0.999871,
-          0.999978,
-          1.000032
+          1.000247,
+          0.99993,
+          1.000035,
+          0.99995,
+          0.999898,
+          0.999991,
+          0.999897,
+          1.0001,
+          1.000002,
+          0.999976,
+          0.999981,
+          0.999922
         ],
-        "thesis": "United Stables: range-bound (30d +0.0%), RSI 56 (neutral), low volatility.",
+        "thesis": "United Stables: range-bound (30d -0.0%), RSI 55 (neutral), low volatility.",
         "buy": "Add on pullbacks toward the 30-day pivot $1.00; stronger entry near support $1.00.",
-        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 56).",
+        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 55).",
         "sell": "Trim if RSI runs above 72 or price closes below support $1.00 on rising volume.",
         "flow_note": "",
         "image": "https://coin-images.coingecko.com/coins/images/71157/large/united-stables-logo.jpg?1766061640",
@@ -3356,113 +3183,9 @@
             "url": "https://www.coingecko.com/en/coins/united-stables"
           }
         ],
-        "rank": 2,
+        "rank": 1,
         "tier": "core",
         "signal": 68,
-        "consensus": {
-          "direction": "Bullish",
-          "conviction": 66,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bullish"
-            }
-          ],
-          "note": "1 of 1 signals lean bullish."
-        },
-        "news": {
-          "available": false,
-          "tone": 0.0,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
-        }
-      },
-      {
-        "name": "LEO Token",
-        "ticker": "LEO",
-        "sector": "Other",
-        "price": 9.3,
-        "rsi": 54.9,
-        "volatility": 5.93,
-        "changes": {
-          "d1": 0.07,
-          "d7": 7.35,
-          "d30": 0.68
-        },
-        "levels": {
-          "pivot": 9.30209,
-          "support": 9.260382
-        },
-        "components": {
-          "momentum": 50,
-          "trend7d": 50,
-          "trend30d": 50,
-          "low_volatility": 95,
-          "rsi_balance": 100,
-          "market_depth": 80
-        },
-        "signal_long": 74,
-        "signal_short": 67,
-        "security": 90,
-        "risk": "low",
-        "spark": [
-          8.713621,
-          8.808895,
-          8.755646,
-          8.821666,
-          8.847528,
-          8.931823,
-          8.93986,
-          8.948831,
-          8.949423,
-          8.900044,
-          8.949548,
-          8.980968,
-          8.95919,
-          8.977044,
-          9.003079,
-          8.991663,
-          9.134579,
-          9.166514,
-          9.157386,
-          9.166089,
-          9.006649,
-          9.020427,
-          9.103078,
-          9.103316,
-          9.097889,
-          9.073361,
-          9.059139,
-          9.065805,
-          9.173492,
-          9.10094,
-          9.101268,
-          9.145764,
-          9.245926,
-          9.308002,
-          9.315492,
-          9.315868,
-          9.260382,
-          9.321238,
-          9.321117,
-          9.293914
-        ],
-        "thesis": "LEO Token: range-bound (30d +0.2%), RSI 55 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $9.30; stronger entry near support $9.26.",
-        "hold": "Hold while price stays above the pivot $9.30 and RSI holds the 40-68 band (now 55).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $9.26 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/8418/large/leo-token.png?1696508607",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/leo-token"
-          }
-        ],
-        "rank": 3,
-        "tier": "crown",
-        "signal": 67,
         "consensus": {
           "direction": "Bullish",
           "conviction": 66,
@@ -3486,16 +3209,16 @@
         "name": "Ripple USD",
         "ticker": "RLUSD",
         "sector": "Other",
-        "price": 0.999897,
-        "rsi": 52.2,
+        "price": 0.999729,
+        "rsi": 57.7,
         "volatility": 0.1,
         "changes": {
-          "d1": 0.01,
+          "d1": 0.0,
           "d7": -0.01,
           "d30": -0.01
         },
         "levels": {
-          "pivot": 0.999834,
+          "pivot": 0.999842,
           "support": 0.999729
         },
         "components": {
@@ -3511,50 +3234,50 @@
         "security": 79,
         "risk": "low",
         "spark": [
-          0.999842,
-          0.99992,
-          1.000007,
-          0.999994,
-          0.999978,
-          0.999887,
-          0.999862,
-          0.999897,
-          0.999931,
-          0.999959,
-          0.999914,
-          0.999971,
+          0.999909,
+          0.999894,
+          1.000009,
+          1.000052,
           1.000065,
-          0.999916,
-          1.000031,
-          0.999949,
-          0.999911,
-          0.999989,
+          0.999973,
+          0.999818,
+          0.999885,
+          0.999891,
+          0.999953,
+          0.999942,
+          1.000024,
+          0.999979,
+          0.999952,
           0.99997,
           0.999982,
-          0.999906,
-          0.999999,
-          0.999966,
-          0.999984,
-          0.999994,
-          1.000009,
-          1.000122,
-          1.000035,
-          0.999993,
-          0.999983,
-          0.999947,
+          0.999926,
+          0.999951,
+          0.999892,
+          0.999941,
+          0.999894,
+          1.000026,
+          0.999874,
+          0.999963,
+          1.000024,
+          1.000073,
+          0.999969,
+          1.000099,
+          0.999962,
+          1.000017,
+          0.999843,
+          0.999908,
+          0.999787,
           0.999913,
-          0.999827,
-          0.999868,
-          0.999886,
-          0.999862,
-          0.999808,
+          0.999858,
+          0.999866,
+          0.999824,
           0.999747,
-          0.999876,
-          0.999906
+          0.999889,
+          0.999841
         ],
-        "thesis": "Ripple USD: range-bound (30d +0.0%), RSI 52 (neutral), low volatility.",
+        "thesis": "Ripple USD: range-bound (30d +0.0%), RSI 58 (neutral), low volatility.",
         "buy": "Add on pullbacks toward the 30-day pivot $1.00; stronger entry near support $1.00.",
-        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 52).",
+        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 58).",
         "sell": "Trim if RSI runs above 72 or price closes below support $1.00 on rising volume.",
         "flow_note": "",
         "image": "https://coin-images.coingecko.com/coins/images/39651/large/RLUSD_200x200_%281%29.png?1727376633",
@@ -3562,122 +3285,10 @@
           {
             "title": "CoinGecko market data",
             "url": "https://www.coingecko.com/en/coins/ripple-usd"
-          },
-          {
-            "title": "GDELT global news",
-            "url": "https://www.gdeltproject.org/"
           }
         ],
-        "rank": 4,
+        "rank": 2,
         "tier": "crown",
-        "signal": 67,
-        "consensus": {
-          "direction": "Bullish",
-          "conviction": 41,
-          "votes": [
-            {
-              "source": "Quant",
-              "label": "Bullish"
-            },
-            {
-              "source": "Global news",
-              "label": "Neutral"
-            }
-          ],
-          "note": "1 of 2 signals lean bullish."
-        },
-        "news": {
-          "available": true,
-          "tone": 0.34,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
-        }
-      },
-      {
-        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
-        "ticker": "EURSAFO",
-        "sector": "Other",
-        "price": 1.1,
-        "rsi": 54.0,
-        "volatility": 1.18,
-        "changes": {
-          "d1": 0.01,
-          "d7": -0.37,
-          "d30": -2.43
-        },
-        "levels": {
-          "pivot": 1.100053,
-          "support": 1.09773
-        },
-        "components": {
-          "momentum": 50,
-          "trend7d": 50,
-          "trend30d": 50,
-          "low_volatility": 99,
-          "rsi_balance": 98,
-          "market_depth": 34
-        },
-        "signal_long": 64,
-        "signal_short": 67,
-        "security": 71,
-        "risk": "low",
-        "spark": [
-          1.103607,
-          1.103607,
-          1.103351,
-          1.103351,
-          1.103351,
-          1.103351,
-          1.103454,
-          1.103454,
-          1.103454,
-          1.102409,
-          1.10321,
-          1.10256,
-          1.105882,
-          1.107274,
-          1.10737,
-          1.107913,
-          1.108033,
-          1.107402,
-          1.1056,
-          1.105616,
-          1.107332,
-          1.107154,
-          1.107411,
-          1.106059,
-          1.107616,
-          1.109197,
-          1.108105,
-          1.110454,
-          1.109015,
-          1.108115,
-          1.106485,
-          1.101001,
-          1.096703,
-          1.09773,
-          1.098002,
-          1.104349,
-          1.101741,
-          1.098792,
-          1.099449,
-          1.099609
-        ],
-        "thesis": "Spiko Amundi Overnight Swap Fund (EUR): range-bound (30d -0.4%), RSI 54 (neutral), low volatility.",
-        "buy": "Add on pullbacks toward the 30-day pivot $1.10; stronger entry near support $1.10.",
-        "hold": "Hold while price stays above the pivot $1.10 and RSI holds the 40-68 band (now 54).",
-        "sell": "Trim if RSI runs above 72 or price closes below support $1.10 on rising volume.",
-        "flow_note": "",
-        "image": "https://coin-images.coingecko.com/coins/images/102172591/large/Fund_eurSAF0.png?1774104814",
-        "sources": [
-          {
-            "title": "CoinGecko market data",
-            "url": "https://www.coingecko.com/en/coins/spiko-amundi-overnight-swap-fund-eur"
-          }
-        ],
-        "rank": 5,
-        "tier": "core",
         "signal": 67,
         "consensus": {
           "direction": "Bullish",
@@ -3702,24 +3313,24 @@
         "name": "USD1",
         "ticker": "USD1",
         "sector": "Other",
-        "price": 0.998845,
-        "rsi": 52.1,
+        "price": 0.998824,
+        "rsi": 58.3,
         "volatility": 0.16,
         "changes": {
           "d1": -0.01,
-          "d7": 0.05,
+          "d7": 0.04,
           "d30": 0.05
         },
         "levels": {
-          "pivot": 0.998927,
-          "support": 0.998625
+          "pivot": 0.998934,
+          "support": 0.998736
         },
         "components": {
           "momentum": 50,
           "trend7d": 50,
           "trend30d": 50,
           "low_volatility": 100,
-          "rsi_balance": 94,
+          "rsi_balance": 93,
           "market_depth": 25
         },
         "signal_long": 61,
@@ -3727,50 +3338,50 @@
         "security": 67,
         "risk": "low",
         "spark": [
-          0.998434,
-          0.998447,
-          0.998568,
-          0.998657,
-          0.998875,
-          0.998736,
-          0.998802,
-          0.99881,
-          0.998744,
-          0.998868,
-          0.998953,
-          0.999064,
-          0.999058,
-          0.998926,
-          0.999008,
+          0.998525,
+          0.99865,
+          0.998628,
+          0.998717,
+          0.99883,
+          0.998723,
+          0.998794,
+          0.998792,
+          0.998936,
+          0.998965,
+          0.998844,
+          0.999202,
+          0.998969,
+          0.998928,
+          0.999052,
+          0.998794,
+          0.99884,
+          0.999011,
+          0.999159,
+          0.999073,
+          0.998947,
+          0.99904,
+          0.998966,
+          0.99912,
+          0.999284,
+          0.999022,
+          0.999062,
+          0.999172,
+          0.99897,
+          0.99905,
+          0.99899,
+          0.999082,
           0.998662,
-          0.998793,
-          0.998795,
-          0.999032,
-          0.999222,
-          0.999007,
-          0.999058,
-          0.999074,
-          0.999023,
-          0.999037,
-          0.998981,
-          0.999152,
-          0.999152,
-          0.998953,
-          0.99889,
-          0.998729,
-          0.998863,
-          0.998898,
-          0.998625,
-          0.998911,
-          0.998972,
-          0.999142,
-          0.998774,
-          0.998903,
-          0.999006
+          0.998859,
+          0.998948,
+          0.999123,
+          0.998948,
+          0.998855,
+          0.998935,
+          0.998893
         ],
-        "thesis": "USD1: range-bound (30d +0.0%), RSI 52 (neutral), low volatility.",
+        "thesis": "USD1: range-bound (30d -0.0%), RSI 58 (neutral), low volatility.",
         "buy": "Add on pullbacks toward the 30-day pivot $1.00; stronger entry near support $1.00.",
-        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 52).",
+        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 58).",
         "sell": "Trim if RSI runs above 72 or price closes below support $1.00 on rising volume.",
         "flow_note": "",
         "image": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
@@ -3778,13 +3389,117 @@
           {
             "title": "CoinGecko market data",
             "url": "https://www.coingecko.com/en/coins/usd1-wlfi"
+          }
+        ],
+        "rank": 3,
+        "tier": "core",
+        "signal": 67,
+        "consensus": {
+          "direction": "Bullish",
+          "conviction": 66,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bullish"
+            }
+          ],
+          "note": "1 of 1 signals lean bullish."
+        },
+        "news": {
+          "available": false,
+          "tone": 0.0,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      },
+      {
+        "name": "Open USD",
+        "ticker": "OUSD",
+        "sector": "Other",
+        "price": 0.999733,
+        "rsi": 53.3,
+        "volatility": 2.25,
+        "changes": {
+          "d1": 0.03,
+          "d7": 0.11,
+          "d30": 0.04
+        },
+        "levels": {
+          "pivot": 0.999553,
+          "support": 0.999168
+        },
+        "components": {
+          "momentum": 50,
+          "trend7d": 50,
+          "trend30d": 50,
+          "low_volatility": 98,
+          "rsi_balance": 96,
+          "market_depth": 2
+        },
+        "signal_long": 56,
+        "signal_short": 67,
+        "security": 57,
+        "risk": "med",
+        "spark": [
+          0.99885,
+          0.99877,
+          1.00131,
+          1.0007,
+          1.00187,
+          1.00304,
+          0.999829,
+          1.000125,
+          0.999927,
+          0.999837,
+          0.999245,
+          0.999498,
+          0.999939,
+          0.99982,
+          0.999627,
+          0.999799,
+          0.999637,
+          0.99996,
+          0.999796,
+          0.999357,
+          1.011188,
+          1.000059,
+          1.000716,
+          1.000487,
+          1.000479,
+          0.999807,
+          0.999501,
+          0.999843,
+          0.99986,
+          0.999651,
+          0.998644,
+          0.999114,
+          0.999396,
+          0.99939,
+          0.999494,
+          0.99922,
+          0.99967,
+          0.999532,
+          0.999712,
+          0.999764
+        ],
+        "thesis": "Open USD: range-bound (30d -0.0%), RSI 53 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $1.00; stronger entry near support $1.00.",
+        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 53).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $1.00 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/102174264/large/open_standard.png?1782864430",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/open-usd"
           },
           {
             "title": "GDELT global news",
             "url": "https://www.gdeltproject.org/"
           }
         ],
-        "rank": 6,
+        "rank": 4,
         "tier": "core",
         "signal": 67,
         "consensus": {
@@ -3804,10 +3519,19 @@
         },
         "news": {
           "available": true,
-          "tone": -0.4,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
+          "tone": 0.0,
+          "volume": 1,
+          "countries": [
+            "Turkey"
+          ],
+          "headlines": [
+            {
+              "title": "K\u00fcresel piyasalarda g\u00f6zler Fedin faiz karar\u0131na \u00e7evrildi",
+              "url": "https://www.haberler.com/ekonomi/kuresel-piyasalarda-gozler-fed-in-faiz-kararina-20506533-haberi/",
+              "domain": "haberler.com",
+              "country": "Turkey"
+            }
+          ]
         }
       },
       {
@@ -3815,15 +3539,15 @@
         "ticker": "USDG",
         "sector": "Other",
         "price": 1.0,
-        "rsi": 59.7,
+        "rsi": 58.9,
         "volatility": 0.1,
         "changes": {
-          "d1": 0.01,
+          "d1": 0.0,
           "d7": 0.01,
-          "d30": 0.03
+          "d30": 0.01
         },
         "levels": {
-          "pivot": 1.000092,
+          "pivot": 1.000097,
           "support": 0.999995
         },
         "components": {
@@ -3831,58 +3555,58 @@
           "trend7d": 50,
           "trend30d": 50,
           "low_volatility": 100,
-          "rsi_balance": 90,
+          "rsi_balance": 91,
           "market_depth": 45
         },
-        "signal_long": 65,
+        "signal_long": 66,
         "signal_short": 66,
         "security": 75,
         "risk": "low",
         "spark": [
-          0.999955,
-          1.000001,
-          1.000052,
-          1.000132,
-          1.000146,
-          1.000201,
-          1.000171,
-          1.000173,
-          1.000068,
-          1.000004,
-          1.000048,
-          1.000159,
-          1.000118,
-          1.000131,
-          1.000125,
-          1.000139,
-          0.999965,
-          1.000105,
-          1.000139,
-          1.000081,
-          1.000087,
-          1.000063,
-          1.000052,
-          1.000162,
-          1.000161,
-          1.000195,
-          1.000304,
-          1.000271,
-          1.000111,
-          1.000003,
-          1.000066,
-          1.000084,
           1.000094,
-          1.00005,
-          1.000086,
-          1.000138,
-          1.000063,
-          1.000055,
+          0.999931,
+          1.000026,
+          1.000222,
+          1.000149,
+          1.000137,
+          1.000121,
+          1.000116,
           1.00017,
-          1.000089
+          1.000018,
+          1.000102,
+          1.000256,
+          1.000134,
+          1.000156,
+          1.000094,
+          1.000112,
+          1.000014,
+          1.000152,
+          1.000153,
+          1.000117,
+          1.000093,
+          1.000101,
+          1.000042,
+          1.000098,
+          1.000297,
+          1.000292,
+          1.000133,
+          1.000274,
+          1.000105,
+          1.000108,
+          1.000127,
+          1.000157,
+          1.000047,
+          1.000064,
+          1.000076,
+          1.000179,
+          1.000056,
+          1.000057,
+          1.000169,
+          1.000086
         ],
-        "thesis": "Global Dollar: range-bound (30d +0.0%), RSI 60 (neutral), low volatility.",
+        "thesis": "Global Dollar: range-bound (30d +0.0%), RSI 59 (neutral), low volatility.",
         "buy": "Add on pullbacks toward the 30-day pivot $1.00; stronger entry near support $1.00.",
-        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 60).",
+        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 59).",
         "sell": "Trim if RSI runs above 72 or price closes below support $1.00 on rising volume.",
         "flow_note": "",
         "image": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111",
@@ -3896,8 +3620,8 @@
             "url": "https://www.gdeltproject.org/"
           }
         ],
-        "rank": 7,
-        "tier": "core",
+        "rank": 5,
+        "tier": "crown",
         "signal": 66,
         "consensus": {
           "direction": "Bullish",
@@ -3917,9 +3641,18 @@
         "news": {
           "available": true,
           "tone": -0.36,
-          "volume": 0,
-          "countries": [],
-          "headlines": []
+          "volume": 1,
+          "countries": [
+            "Turkey"
+          ],
+          "headlines": [
+            {
+              "title": "K\u00fcresel piyasalarda g\u00f6zler Fedin faiz karar\u0131na \u00e7evrildi",
+              "url": "https://www.haberler.com/ekonomi/kuresel-piyasalarda-gozler-fed-in-faiz-kararina-20506533-haberi/",
+              "domain": "haberler.com",
+              "country": "Turkey"
+            }
+          ]
         }
       },
       {
@@ -3944,27 +3677,24 @@
           "trend30d": 50,
           "low_volatility": 100,
           "rsi_balance": 89,
-          "market_depth": 27
+          "market_depth": 30
         },
-        "signal_long": 61,
+        "signal_long": 62,
         "signal_short": 66,
-        "security": 67,
+        "security": 68,
         "risk": "low",
         "spark": [
           1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           1.0,
-          1,
-          1,
-          1,
-          1,
-          1.0,
-          1,
-          1,
-          1.0,
-          1.0,
-          1,
-          1,
-          1,
           1.0,
           1.0,
           1,
@@ -3981,16 +3711,19 @@
           1,
           1,
           1,
-          1.0,
-          1,
-          1,
           1,
           1,
           1,
           1,
           1,
           1.0,
-          1.0
+          1.0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
         ],
         "thesis": "BlackRock USD Institutional Digital Liquidity Fund: range-bound (30d +0.0%), RSI 50 (neutral), low volatility.",
         "buy": "Add on pullbacks toward the 30-day pivot $1.00; stronger entry near support $1.00.",
@@ -4004,7 +3737,7 @@
             "url": "https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund"
           }
         ],
-        "rank": 8,
+        "rank": 6,
         "tier": "core",
         "signal": 66,
         "consensus": {
@@ -4017,6 +3750,214 @@
             }
           ],
           "note": "1 of 1 signals lean bullish."
+        },
+        "news": {
+          "available": false,
+          "tone": 0.0,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      },
+      {
+        "name": "Falcon USD",
+        "ticker": "USDF",
+        "sector": "Other",
+        "price": 0.995947,
+        "rsi": 58.3,
+        "volatility": 0.94,
+        "changes": {
+          "d1": 0.0,
+          "d7": 0.08,
+          "d30": 0.15
+        },
+        "levels": {
+          "pivot": 0.995906,
+          "support": 0.99559
+        },
+        "components": {
+          "momentum": 50,
+          "trend7d": 50,
+          "trend30d": 50,
+          "low_volatility": 99,
+          "rsi_balance": 93,
+          "market_depth": 7
+        },
+        "signal_long": 56,
+        "signal_short": 66,
+        "security": 59,
+        "risk": "med",
+        "spark": [
+          0.995235,
+          0.995574,
+          0.993995,
+          0.99562,
+          0.995599,
+          0.995651,
+          0.995744,
+          0.995752,
+          0.995903,
+          0.995903,
+          0.995876,
+          0.996132,
+          0.995981,
+          0.996127,
+          0.996299,
+          0.995968,
+          0.995857,
+          0.995992,
+          0.996072,
+          0.996076,
+          0.995857,
+          0.995843,
+          0.995793,
+          0.995872,
+          0.996243,
+          0.996131,
+          0.996078,
+          0.996292,
+          1.001155,
+          0.996085,
+          0.996003,
+          0.995851,
+          0.995696,
+          0.995643,
+          0.99565,
+          0.996107,
+          0.996074,
+          0.995874,
+          0.995921,
+          0.99591
+        ],
+        "thesis": "Falcon USD: range-bound (30d +0.0%), RSI 58 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $1.00; stronger entry near support $1.00.",
+        "hold": "Hold while price stays above the pivot $1.00 and RSI holds the 40-68 band (now 58).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $1.00 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/54558/large/ff_200_X_200.png?1740741076",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/falcon-finance"
+          }
+        ],
+        "rank": 7,
+        "tier": "core",
+        "signal": 66,
+        "consensus": {
+          "direction": "Bullish",
+          "conviction": 66,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bullish"
+            }
+          ],
+          "note": "1 of 1 signals lean bullish."
+        },
+        "news": {
+          "available": false,
+          "tone": 0.0,
+          "volume": 0,
+          "countries": [],
+          "headlines": []
+        }
+      },
+      {
+        "name": "Stellar",
+        "ticker": "XLM",
+        "sector": "Payments",
+        "price": 0.122886,
+        "rsi": 53.8,
+        "volatility": 16.14,
+        "changes": {
+          "d1": 3.65,
+          "d7": 15.88,
+          "d30": -15.72
+        },
+        "levels": {
+          "pivot": 0.121635,
+          "support": 0.116774
+        },
+        "components": {
+          "momentum": 48,
+          "trend7d": 52,
+          "trend30d": 51,
+          "low_volatility": 85,
+          "rsi_balance": 97,
+          "market_depth": 66
+        },
+        "signal_long": 69,
+        "signal_short": 65,
+        "security": 80,
+        "risk": "low",
+        "spark": [
+          0.107319,
+          0.102032,
+          0.107736,
+          0.109804,
+          0.116552,
+          0.112009,
+          0.114682,
+          0.118332,
+          0.118844,
+          0.119479,
+          0.119943,
+          0.118758,
+          0.123336,
+          0.122362,
+          0.12244,
+          0.123507,
+          0.122884,
+          0.122435,
+          0.125003,
+          0.122274,
+          0.12182,
+          0.121962,
+          0.121683,
+          0.121808,
+          0.123466,
+          0.123837,
+          0.122871,
+          0.121467,
+          0.1228,
+          0.120424,
+          0.118915,
+          0.118837,
+          0.117152,
+          0.116774,
+          0.123874,
+          0.120364,
+          0.121165,
+          0.121155,
+          0.123622,
+          0.122042
+        ],
+        "thesis": "Stellar: range-bound (30d +1.6%), RSI 54 (neutral), low volatility.",
+        "buy": "Add on pullbacks toward the 30-day pivot $0.12; stronger entry near support $0.12.",
+        "hold": "Hold while price stays above the pivot $0.12 and RSI holds the 40-68 band (now 54).",
+        "sell": "Trim if RSI runs above 72 or price closes below support $0.12 on rising volume.",
+        "flow_note": "",
+        "image": "https://coin-images.coingecko.com/coins/images/100/large/fmpFRHHQ_400x400.jpg?1735231350",
+        "sources": [
+          {
+            "title": "CoinGecko market data",
+            "url": "https://www.coingecko.com/en/coins/stellar"
+          }
+        ],
+        "rank": 8,
+        "tier": "crown",
+        "signal": 65,
+        "consensus": {
+          "direction": "Bearish",
+          "conviction": 66,
+          "votes": [
+            {
+              "source": "Quant",
+              "label": "Bearish"
+            }
+          ],
+          "note": "1 of 1 signals lean bearish."
         },
         "news": {
           "available": false,
